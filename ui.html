@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RAG Fitness Coach</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' }</script>
+  <style>
+    :root{
+      --glass-light: rgba(255,255,255,.94); /* more opaque for readability */
+      --glass-dark:  rgba(17,24,39,.90);
+      --ink-light:  #0f172a; /* slate-900 */
+      --ink-dark:   #e5e7eb; /* slate-200 */
+    }
+
+    /* Hero gym background + stronger veil for contrast */
+    .hero{position:fixed;inset:0;z-index:-3;
+      background:
+        linear-gradient(to bottom right, rgba(2,6,23,.78), rgba(2,6,23,.55)),
+        url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?q=80&w=2400&auto=format&fit=crop') center/cover no-repeat;
+    }
+    .veil{position:fixed;inset:0;z-index:-2;background: radial-gradient(1200px 600px at 60% 0%, rgba(255,255,255,.06), transparent 60%)}
+
+    /* Dumbbell pattern (very subtle) */
+    .pattern{position:fixed;inset:0;z-index:-1;opacity:.08;pointer-events:none}
+    .float-slow{animation:float 18s linear infinite}
+    @keyframes float{0%{transform:translateY(0)}50%{transform:translateY(-18px)}100%{transform:translateY(0)}}
+
+    /* Glass cards */
+    .glass{backdrop-filter: blur(10px); box-shadow: 0 15px 35px rgba(0,0,0,.14); border:1px solid rgba(255,255,255,.25)}
+    .glass.light{background:var(--glass-light); color:var(--ink-light)}
+    .glass.dark{background:var(--glass-dark);  color:var(--ink-dark)}
+
+    /* Inputs */
+    textarea{background:rgba(255,255,255,.9)!important;color:#0f172a!important}
+    textarea::placeholder{color:#94a3b8}
+
+    /* Markdown polish */
+    .md h3{margin:1rem 0 .25rem;font-weight:700;font-size:1.05rem;display:flex;gap:.5rem;align-items:center}
+    .md ul{list-style:disc;padding-left:1.25rem}
+    .md p{margin:.5rem 0}
+    .badge{font-size:.7rem}
+    /* Color-code sections */
+    #answer h3:has(span.sec-summary)::before{content:'✅ '}
+    #answer h3:has(span.sec-steps)::before{content:'🪜 '}
+    #answer h3:has(span.sec-cues)::before{content:'🎯 '}
+    #answer h3:has(span.sec-mistakes)::before{content:'⚠️ '}
+    #answer h3:has(span.sec-safety)::before{content:'🛡️ '}
+  </style>
+</head>
+<body class="min-h-screen text-slate-900 dark:text-slate-100">
+  <!-- Background layers -->
+  <div class="hero"></div>
+  <div class="veil"></div>
+  <svg class="pattern float-slow" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+    <defs>
+      <g id="db"><rect x="-28" y="-8" width="56" height="16" rx="3"/><rect x="-12" y="-22" width="24" height="44" rx="4"/><rect x="-4" y="-30" width="8" height="60" rx="4"/></g>
+    </defs>
+    <g fill="currentColor" class="text-white">
+      <use href="#db" x="140" y="120" transform="rotate(-12 140 120) scale(1.1)"/>
+      <use href="#db" x="620" y="180" transform="rotate(8 620 180) scale(1.3)"/>
+      <use href="#db" x="420" y="420" transform="rotate(-22 420 420) scale(1.0)"/>
+    </g>
+  </svg>
+
+  <div class="max-w-7xl mx-auto px-4 md:px-6 py-6 md:py-10">
+    <!-- Top Bar (force dark-on-light contrast inside) -->
+    <div class="glass light dark:dark rounded-2xl px-4 md:px-6 py-3 md:py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3 md:gap-4">
+        <div class="h-10 w-10 rounded-2xl bg-gradient-to-br from-indigo-500 to-emerald-500 text-white grid place-items-center shadow-md">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="currentColor"><path d="M4 6h16v2H4zM4 11h16v2H4zM4 16h10v2H4z"/></svg>
+        </div>
+        <div>
+          <h1 class="text-2xl md:text-3xl font-bold tracking-tight">RAG Fitness Coach</h1>
+          <p id="statusLine" class="text-xs text-slate-600">Booting…</p>
+        </div>
+      </div>
+      <span id="whoamiChip" class="badge rounded-full bg-white/70 text-slate-700 px-2 py-1 border border-white/80">model: …</span>
+    </div>
+
+    <!-- Main -->
+    <div class="mt-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+      <!-- Ask Panel -->
+      <section class="glass light dark:dark rounded-2xl shadow-xl lg:col-span-2">
+        <div class="p-6">
+          <label for="question" class="block text-sm font-medium mb-2">Ask about form, safety, or cues</label>
+          <textarea id="question" rows="4" placeholder="e.g., How do I do squats safely?" class="w-full resize-y rounded-3xl border border-indigo-300/80 px-4 py-3 outline-none focus:ring-2 focus:ring-indigo-500/70 shadow-inner"></textarea>
+          <div class="mt-3 flex flex-wrap items-center gap-3">
+            <button id="askBtn" class="inline-flex items-center gap-2 rounded-2xl bg-gradient-to-r from-indigo-500 to-emerald-500 hover:from-indigo-600 hover:to-emerald-600 text-white px-5 py-3 shadow-lg transition">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"></path><path d="M22 2l-7 20-4-9-9-4 20-7z"></path></svg>
+              Ask
+            </button>
+            <button id="clearBtn" class="rounded-2xl border border-slate-300 px-4 py-2.5 text-slate-800 hover:bg-white/80 transition">Clear</button>
+          </div>
+        </div>
+
+        <div id="answerWrap" class="border-t border-white/40 p-6 hidden">
+          <div id="kbBanner" class="hidden mb-4 rounded-xl border border-amber-300 bg-amber-50 text-amber-800 px-4 py-3 text-sm">
+            ⚠️ Answered without KB context (free-form). Try a more fitness-specific question to use your knowledge base.
+          </div>
+          <div id="answer" class="md prose prose-slate max-w-none text-[15px]"></div>
+
+          <h3 class="mt-6 text-sm font-semibold">Context</h3>
+          <div id="context" class="mt-2 grid gap-2"></div>
+        </div>
+      </section>
+
+      <!-- History Panel -->
+      <aside class="glass light dark:dark rounded-2xl shadow-xl p-6">
+        <div class="flex items-center justify-between mb-3">
+          <h3 class="text-base font-semibold flex items-center gap-2">📝 Recent Conversations</h3>
+          <button id="clearHistory" class="text-xs text-slate-600 hover:text-slate-800">Clear</button>
+        </div>
+        <ul id="historyList" class="space-y-2 text-sm">
+          <li class="text-slate-600">No conversations yet.</li>
+        </ul>
+      </aside>
+    </div>
+
+    <div id="toast" class="fixed bottom-4 left-1/2 -translate-x-1/2 hidden px-4 py-2 rounded-xl bg-slate-900 text-white shadow-lg"></div>
+  </div>
+
+  <script>
+    const API_BASE = location.origin;
+    const $ = (sel)=>document.querySelector(sel);
+
+    // Markdown minimal renderer
+    function renderMarkdown(md){
+      md = md.replace(/[&<>]/g, s=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[s]));
+      md = md.replace(/^### (.*)$/gm,'<h3>$1</h3>');
+      md = md.replace(/^(?:[-*•]\s.+(?:\n|$))+?/gm, block=>{
+        const items = block.trim().split(/\n/).map(l=>l.replace(/^[-*•]\s?/, '').trim()).filter(Boolean);
+        return '<ul>'+items.map(it=>`<li>${it}</li>`).join('')+'</ul>';
+      });
+      md = md.split(/\n{2,}/).map(p=>{ if(p.startsWith('<h3>')||p.startsWith('<ul>')) return p; return `<p>${p.replace(/\n/g,'<br/>')}</p>`; }).join('\n');
+      // add icons by inserting span markers the CSS targets
+      md = md.replace(/<h3>✅ Summary<\/h3>/g,'<h3><span class="sec-summary"></span>✅ Summary</h3>')
+             .replace(/<h3>🪜 Steps<\/h3>/g,'<h3><span class="sec-steps"></span>🪜 Steps</h3>')
+             .replace(/<h3>🎯 Key Cues<\/h3>/g,'<h3><span class="sec-cues"></span>🎯 Key Cues</h3>')
+             .replace(/<h3>⚠️ Common Mistakes<\/h3>/g,'<h3><span class="sec-mistakes"></span>⚠️ Common Mistakes</h3>')
+             .replace(/<h3>🛡️ Safety<\/h3>/g,'<h3><span class="sec-safety"></span>🛡️ Safety</h3>');
+      return md;
+    }
+
+    const toast=(msg,ms=1800)=>{const t=document.getElementById('toast');t.textContent=msg;t.classList.remove('hidden');setTimeout(()=>t.classList.add('hidden'),ms)};
+
+    const HISTORY_KEY='rag_fitness_history_v1';
+    const loadHistory=()=>JSON.parse(localStorage.getItem(HISTORY_KEY)||'[]');
+    const saveHistory=(arr)=>localStorage.setItem(HISTORY_KEY, JSON.stringify(arr.slice(0,20)));
+    function renderHistory(){
+      const items = loadHistory();
+      const list = document.getElementById('historyList'); list.innerHTML='';
+      if(!items.length){ list.innerHTML='<li class="text-slate-600">No conversations yet.</li>'; return; }
+      for(const it of items){
+        const li=document.createElement('li');
+        li.className='group rounded-xl bg-white/70 border border-white/80 p-3 hover:bg-white/80 cursor-pointer backdrop-blur';
+        li.innerHTML=`
+          <div class='flex items-center justify-between'>
+            <div class='font-medium truncate max-w-[65%] text-slate-800'>${it.question}</div>
+            <div class='text-[10px] text-slate-500'>${new Date(it.created_at).toLocaleString()}</div>
+          </div>
+          <div class='text-xs text-slate-600 line-clamp-2'>${it.answer.replace(/<[^>]+>/g,'')}</div>`;
+        li.addEventListener('click',()=>{
+          document.getElementById('question').value = it.question;
+          showAnswer(it.answer, it.context, it.conversation_id);
+          toast('Loaded from history');
+        });
+        list.appendChild(li);
+      }
+    }
+
+    async function checkWhoAmI(){
+      try{ const r=await fetch(`${API_BASE}/whoami`); const j=await r.json();
+        document.getElementById('whoamiChip').textContent = j.provider==='groq'?`model: ${j.model}`:'model: local-fallback';
+      }catch{ document.getElementById('whoamiChip').textContent='model: unknown'; }
+    }
+    async function checkHealth(){
+      try{ const r=await fetch(`${API_BASE}/health`); document.getElementById('statusLine').textContent=r.ok?'API: healthy':'API: unreachable'; }
+      catch{ document.getElementById('statusLine').textContent='API: unreachable'; }
+    }
+
+    let lastConversationId=null;
+    function showTyping(){
+      document.getElementById('answerWrap').classList.remove('hidden');
+      document.getElementById('kbBanner').classList.add('hidden');
+      document.getElementById('answer').innerHTML='<p class="typing">Thinking</p>';
+      document.getElementById('context').innerHTML='';
+    }
+    function showAnswer(answerHtml, passages, cid){
+      document.getElementById('answerWrap').classList.remove('hidden');
+      lastConversationId = cid || null;
+      if(!passages || passages.length===0){ document.getElementById('kbBanner').classList.remove('hidden'); } else { document.getElementById('kbBanner').classList.add('hidden'); }
+      document.getElementById('answer').innerHTML=answerHtml;
+      const wrap = document.getElementById('context'); wrap.innerHTML='';
+      (passages||[]).forEach(p=>{
+        const card=document.createElement('div');
+        card.className='rounded-xl bg-white/85 border border-white/80 p-3';
+        card.innerHTML=`
+          <div class='flex items-center justify-between'>
+            <div class='text-sm font-semibold text-slate-800'>${p.title}</div>
+            <span class='badge text-slate-600'>score: ${typeof p.score==='number'?p.score.toFixed(3):p.score}</span>
+          </div>
+          <p class='text-sm mt-1 text-slate-700'>${p.text}</p>`;
+        wrap.appendChild(card);
+      });
+    }
+
+    async function askQuestion(){
+      const q=document.getElementById('question').value.trim(); if(!q){toast('Type a question first'); return;}
+      showTyping();
+      try{
+        const r=await fetch(`${API_BASE}/question`,{method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify({question:q})});
+        const j=await r.json(); if(!r.ok) throw new Error(j.error||('HTTP '+r.status));
+        const answerHtml = renderMarkdown(j.answer||'');
+        showAnswer(answerHtml, j.context, j.conversation_id);
+        const items=loadHistory(); items.unshift({question:q, answer:answerHtml, context:j.context, conversation_id:j.conversation_id, created_at:new Date().toISOString()});
+        saveHistory(items); renderHistory();
+      }catch(e){ document.getElementById('answer').innerHTML = `<p class='text-red-700'>Error: ${e.message}</p>`; }
+    }
+
+    document.getElementById('askBtn').addEventListener('click', askQuestion);
+    document.getElementById('clearBtn').addEventListener('click', ()=>{ document.getElementById('question').value=''; document.getElementById('question').focus(); });
+    document.getElementById('clearHistory').addEventListener('click', ()=>{ localStorage.removeItem(HISTORY_KEY); renderHistory(); toast('History cleared'); });
+
+    checkHealth(); checkWhoAmI(); renderHistory();
+  </script>
+</body>
+</html>

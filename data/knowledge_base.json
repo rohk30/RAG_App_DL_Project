@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "doc_1",
+    "title": "Push-Up",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Triceps, Shoulders, Core. Instructions: Start in a plank position, lower your body until your chest nearly touches the floor, then push back up to the starting position."
+  },
+  {
+    "id": "doc_2",
+    "title": "Goblet Squat",
+    "text": "Activity: Strength, Equipment: Dumbbell, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Hamstrings, Core. Instructions: Hold a dumbbell at your chest, squat down by bending your knees and hips, then push through your heels to return to standing."
+  },
+  {
+    "id": "doc_3",
+    "title": "Deadlift",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Lower Body, Type: Pull, Muscle Groups: Hamstrings, Glutes, Back, Core. Instructions: Stand with feet hip-width apart, grip the barbell, lift it by straightening your legs and hips, then lower it back to the ground."
+  },
+  {
+    "id": "doc_4",
+    "title": "Plank",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Core, Shoulders, Glutes. Instructions: Keep your forearms on the ground, body in a straight line from head to heels, and hold the position."
+  },
+  {
+    "id": "doc_5",
+    "title": "Kettlebell Swing",
+    "text": "Activity: Cardio, Equipment: Kettlebell, Body Part: Full Body, Type: Pull, Muscle Groups: Glutes, Hamstrings, Core, Shoulders. Instructions: Swing the kettlebell between your legs, then explosively drive your hips forward to swing it to shoulder height."
+  },
+  {
+    "id": "doc_6",
+    "title": "Resistance Band Row",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Lats, Rhomboids, Biceps, Rear Delts. Instructions: Anchor the band, hold handles with arms extended, then pull toward your torso by squeezing your shoulder blades together."
+  },
+  {
+    "id": "doc_7",
+    "title": "Jumping Jacks",
+    "text": "Activity: Warm-Up, Equipment: Bodyweight, Body Part: Full Body, Type: Push, Muscle Groups: Calves, Delts, Hip Flexors, Core. Instructions: Jump feet apart while raising arms overhead, then return to the starting position and repeat."
+  },
+  {
+    "id": "doc_8",
+    "title": "Shoulder Press",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Push, Muscle Groups: Shoulders, Triceps, Upper Chest. Instructions: Hold dumbbells at shoulder height, press them overhead until arms are fully extended, then lower back down."
+  },
+  {
+    "id": "doc_9",
+    "title": "Glute Bridge",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hamstrings, Core. Instructions: Lie on your back, feet flat on the ground, lift your hips by squeezing your glutes, then lower slowly."
+  },
+  {
+    "id": "doc_10",
+    "title": "Hamstring Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Hamstrings, Calves, Lower Back. Instructions: Sit on the floor, extend one leg forward, reach toward your toes while keeping your back straight."
+  },
+  {
+    "id": "doc_11",
+    "title": "Mountain Climbers",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Core, Type: Push, Muscle Groups: Core, Shoulders, Hip Flexors, Quads. Instructions: Start in a plank, drive knees toward chest in a running motion while keeping your core tight."
+  },
+  {
+    "id": "doc_12",
+    "title": "Dumbbell Lateral Raise",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Push, Muscle Groups: Delts, Traps. Instructions: Hold dumbbells by your sides, raise arms laterally to shoulder height, then lower slowly."
+  },
+  {
+    "id": "doc_13",
+    "title": "Russian Twist",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Obliques, Core, Hip Flexors. Instructions: Sit on the floor, lean back, lift feet, and twist torso side to side."
+  },
+  {
+    "id": "doc_14",
+    "title": "Walking Lunges",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Hamstrings. Instructions: Step forward into a lunge, lower hips until both knees are at 90\u00b0, then repeat with other leg."
+  },
+  {
+    "id": "doc_15",
+    "title": "TRX Row",
+    "text": "Activity: Strength, Equipment: TRX, Body Part: Upper Body, Type: Pull, Muscle Groups: Back, Biceps, Rear Delts. Instructions: Lean back holding TRX handles, pull your chest to the handles by squeezing your shoulder blades."
+  },
+  {
+    "id": "doc_16",
+    "title": "Burpees",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Full Body, Type: Push, Muscle Groups: Quads, Chest, Core, Shoulders. Instructions: Drop into squat, kick feet back, do a push-up, return to squat, then jump up."
+  },
+  {
+    "id": "doc_17",
+    "title": "Leg Raises",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Lower Abs, Hip Flexors. Instructions: Lie on your back, lift legs together upward, then slowly lower without touching the floor."
+  },
+  {
+    "id": "doc_18",
+    "title": "Overhead Barbell Press",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Upper Body, Type: Push, Muscle Groups: Shoulders, Triceps, Upper Chest. Instructions: Stand with barbell at shoulder level, press it overhead until arms are extended, lower back down."
+  },
+  {
+    "id": "doc_19",
+    "title": "Bicep Curl",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Pull, Muscle Groups: Biceps, Forearms. Instructions: Hold dumbbells with arms extended, curl them up while keeping elbows close to the torso."
+  },
+  {
+    "id": "doc_20",
+    "title": "Lying Leg Curl",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Pull, Muscle Groups: Hamstrings, Calves. Instructions: Attach band to ankles and anchor point, lie face down, curl heels toward glutes."
+  },
+  {
+    "id": "doc_21",
+    "title": "Calf Raise",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Calves. Instructions: Stand with feet hip-width, raise heels off ground, hold briefly, then lower slowly."
+  },
+  {
+    "id": "doc_22",
+    "title": "Chest Fly",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Shoulders, Biceps. Instructions: Lie on bench, extend arms out to the side with slight elbow bend, bring dumbbells together over chest."
+  },
+  {
+    "id": "doc_23",
+    "title": "Sit-Up",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Push, Muscle Groups: Abs, Hip Flexors. Instructions: Lie on your back, knees bent, curl upper body toward knees, then lower slowly."
+  },
+  {
+    "id": "doc_24",
+    "title": "Romanian Deadlift",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Lower Body, Type: Pull, Muscle Groups: Hamstrings, Glutes, Lower Back. Instructions: Hold barbell, hinge at hips with slight knee bend, lower bar, then return upright."
+  },
+  {
+    "id": "doc_25",
+    "title": "High Knees",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Hip Flexors, Quads, Core. Instructions: Run in place while lifting knees toward chest as high as possible."
+  },
+  {
+    "id": "doc_26",
+    "title": "Cable Face Pull",
+    "text": "Activity: Strength, Equipment: Cable Machine, Body Part: Upper Body, Type: Pull, Muscle Groups: Rear Delts, Traps, Upper Back. Instructions: Pull cable handles toward face with elbows high and outward, squeeze shoulder blades together."
+  },
+  {
+    "id": "doc_27",
+    "title": "Jump Squats",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Calves. Instructions: Perform a squat then jump explosively, land softly and repeat."
+  },
+  {
+    "id": "doc_28",
+    "title": "Side-Lying Leg Lift",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Abductors, Glutes. Instructions: Lie on one side, lift top leg upward while keeping it straight, then lower slowly."
+  },
+  {
+    "id": "doc_29",
+    "title": "Reverse Fly",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Pull, Muscle Groups: Rear Delts, Rhomboids, Traps. Instructions: Hinge at hips, lift arms out to sides with elbows slightly bent, then return slowly."
+  },
+  {
+    "id": "doc_30",
+    "title": "Toe Touches",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Stretch, Muscle Groups: Abs, Hamstrings, Hip Flexors. Instructions: Lie on back with legs up, reach hands toward toes by lifting shoulders off the floor."
+  },
+  {
+    "id": "doc_31",
+    "title": "Standing Oblique Crunch",
+    "text": "Activity: Warm-Up, Equipment: Bodyweight, Body Part: Core, Type: Push, Muscle Groups: Obliques, Abs, Hip Flexors. Instructions: Stand tall, bring elbow and same-side knee together by crunching sideways."
+  },
+  {
+    "id": "doc_32",
+    "title": "Step-Ups",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Calves. Instructions: Step onto elevated surface with one foot, push through heel to stand, then step down."
+  },
+  {
+    "id": "doc_33",
+    "title": "Battle Ropes Slams",
+    "text": "Activity: Cardio, Equipment: Battle Ropes, Body Part: Full Body, Type: Push, Muscle Groups: Shoulders, Arms, Core, Legs. Instructions: Grip ropes, raise both arms, then slam them down forcefully in waves."
+  },
+  {
+    "id": "doc_34",
+    "title": "Bird Dog",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Core, Glutes, Shoulders. Instructions: Start on hands and knees, extend opposite arm and leg, hold, then switch sides."
+  },
+  {
+    "id": "doc_35",
+    "title": "Incline Bench Press",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Triceps, Shoulders. Instructions: Lie on incline bench, press barbell from chest to extended arms, then lower."
+  },
+  {
+    "id": "doc_36",
+    "title": "Skater Jumps",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Hamstrings. Instructions: Jump sideways from one foot to the other, landing softly and swinging arms."
+  },
+  {
+    "id": "doc_37",
+    "title": "Wall Sit",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Hold, Muscle Groups: Quads, Glutes, Calves. Instructions: Sit against wall with thighs parallel to floor, hold position with back flat."
+  },
+  {
+    "id": "doc_38",
+    "title": "Lat Pulldown",
+    "text": "Activity: Strength, Equipment: Cable Machine, Body Part: Upper Body, Type: Pull, Muscle Groups: Lats, Biceps, Rear Delts. Instructions: Pull bar down to chin level while squeezing shoulder blades, then release slowly."
+  },
+  {
+    "id": "doc_39",
+    "title": "Toe Tap Crunch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Push, Muscle Groups: Abs, Hip Flexors. Instructions: Lie on back with legs up, tap toes with alternating hands during crunch movement."
+  },
+  {
+    "id": "doc_40",
+    "title": "Hip Thrust",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hamstrings, Core. Instructions: Rest upper back on bench, barbell on hips, drive hips up, then lower slowly."
+  },
+  {
+    "id": "doc_41",
+    "title": "Reverse Crunch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Push, Muscle Groups: Lower Abs, Core. Instructions: Lie down, lift hips off floor by curling knees toward chest, then return to start."
+  },
+  {
+    "id": "doc_42",
+    "title": "Arnold Press",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Push, Muscle Groups: Shoulders, Biceps, Chest. Instructions: Start with palms facing body, rotate arms while pressing up overhead, then reverse."
+  },
+  {
+    "id": "doc_43",
+    "title": "Wall Angels",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Shoulders, Upper Back. Instructions: Stand against wall, raise and lower arms like snow angels while keeping contact."
+  },
+  {
+    "id": "doc_44",
+    "title": "Curtsy Lunge",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Inner Thighs. Instructions: Step one foot diagonally behind the other, lower into lunge, then return upright."
+  },
+  {
+    "id": "doc_45",
+    "title": "Standing Calf Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Calves, Ankles. Instructions: Stand facing wall, step one leg back, press heel into ground to stretch."
+  },
+  {
+    "id": "doc_46",
+    "title": "Farmer's Carry",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Full Body, Type: Hold, Muscle Groups: Forearms, Shoulders, Core, Legs. Instructions: Hold weights at sides, walk with tight core and upright posture."
+  },
+  {
+    "id": "doc_47",
+    "title": "Jump Rope",
+    "text": "Activity: Cardio, Equipment: Jump Rope, Body Part: Full Body, Type: Push, Muscle Groups: Calves, Core, Forearms, Shoulders. Instructions: Jump continuously while turning the rope under your feet in rhythm."
+  },
+  {
+    "id": "doc_48",
+    "title": "Clamshells",
+    "text": "Activity: Mobility, Equipment: Resistance Band, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hip Abductors. Instructions: Lie on your side with knees bent and band above knees, open and close your top knee while keeping feet together."
+  },
+  {
+    "id": "doc_49",
+    "title": "Box Jump",
+    "text": "Activity: Cardio, Equipment: Plyo Box, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Calves. Instructions: Stand in front of box, jump onto it with both feet, land softly, and step back down."
+  },
+  {
+    "id": "doc_50",
+    "title": "Cable Bicep Curl",
+    "text": "Activity: Strength, Equipment: Cable Machine, Body Part: Upper Body, Type: Pull, Muscle Groups: Biceps, Forearms. Instructions: Grip the bar, curl it toward your chest by flexing the elbows, then slowly return."
+  },
+  {
+    "id": "doc_51",
+    "title": "Sumo Squat",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Inner Thighs. Instructions: Stand with wide stance, squat down keeping back straight, push through heels to rise."
+  },
+  {
+    "id": "doc_52",
+    "title": "Standing Shoulder Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Deltoids, Triceps. Instructions: Extend one arm across your chest, use the other to pull it closer for a stretch."
+  },
+  {
+    "id": "doc_53",
+    "title": "Resistance Band Chest Press",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Triceps, Shoulders. Instructions: Anchor band behind you, press arms forward until extended, then return."
+  },
+  {
+    "id": "doc_54",
+    "title": "Lunge with Twist",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Full Body, Type: Push, Muscle Groups: Glutes, Quads, Core, Obliques. Instructions: Step into lunge, twist torso toward forward leg, return and repeat."
+  },
+  {
+    "id": "doc_55",
+    "title": "Hollow Hold",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Abs, Hip Flexors. Instructions: Lie on back, lift shoulders and legs off ground, keep lower back pressed to floor."
+  },
+  {
+    "id": "doc_56",
+    "title": "Lat Raise to Front Raise",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Push, Muscle Groups: Shoulders, Traps. Instructions: Raise arms to sides, return, then raise to front; alternate continuously."
+  },
+  {
+    "id": "doc_57",
+    "title": "Inchworm",
+    "text": "Activity: Warm-Up, Equipment: Bodyweight, Body Part: Full Body, Type: Push, Muscle Groups: Shoulders, Core, Hamstrings. Instructions: Bend at hips, walk hands forward to a plank, then walk feet toward hands and repeat."
+  },
+  {
+    "id": "doc_58",
+    "title": "Cable Kickback",
+    "text": "Activity: Strength, Equipment: Cable Machine, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hamstrings. Instructions: Attach ankle strap, kick leg back while keeping knee slightly bent, then return slowly."
+  },
+  {
+    "id": "doc_59",
+    "title": "Bear Crawl",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Full Body, Type: Push, Muscle Groups: Shoulders, Core, Quads. Instructions: Start on hands and toes, move opposite hand and foot forward while keeping hips low."
+  },
+  {
+    "id": "doc_60",
+    "title": "Band Pull Apart",
+    "text": "Activity: Mobility, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Shoulders, Upper Back. Instructions: Hold band in front with arms straight, pull it apart by squeezing shoulder blades."
+  },
+  {
+    "id": "doc_61",
+    "title": "Split Squat",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Hamstrings. Instructions: Place rear foot on elevated surface, lower front leg into squat, then rise."
+  },
+  {
+    "id": "doc_62",
+    "title": "Cable Tricep Pushdown",
+    "text": "Activity: Strength, Equipment: Cable Machine, Body Part: Upper Body, Type: Push, Muscle Groups: Triceps, Forearms. Instructions: Grip bar, press downward until arms are straight, then return slowly."
+  },
+  {
+    "id": "doc_63",
+    "title": "Cobra Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Stretch, Muscle Groups: Abs, Lower Back, Hips. Instructions: Lie face down, press chest up with hands while keeping hips on floor."
+  },
+  {
+    "id": "doc_64",
+    "title": "Dumbbell Chest Press",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Triceps, Shoulders. Instructions: Lie on bench, press dumbbells from chest upward, then lower back down."
+  },
+  {
+    "id": "doc_65",
+    "title": "V-Ups",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Push, Muscle Groups: Abs, Hip Flexors. Instructions: Lie flat, raise legs and upper body to touch toes in a 'V' shape, then lower slowly."
+  },
+  {
+    "id": "doc_66",
+    "title": "Spiderman Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Full Body, Type: Stretch, Muscle Groups: Hip Flexors, Hamstrings, Core. Instructions: Start in lunge, bring both hands inside foot, lower elbows to floor if possible."
+  },
+  {
+    "id": "doc_67",
+    "title": "Chest Opener Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Chest, Shoulders, Biceps. Instructions: Clasp hands behind back, lift arms and open chest while standing tall."
+  },
+  {
+    "id": "doc_68",
+    "title": "Dumbbell Hammer Curl",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Pull, Muscle Groups: Biceps, Forearms. Instructions: Hold dumbbells with neutral grip, curl up, then lower without rotating wrists."
+  },
+  {
+    "id": "doc_69",
+    "title": "Lateral Lunge",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Adductors. Instructions: Step out to the side, bend knee while keeping other leg straight, return to start."
+  },
+  {
+    "id": "doc_70",
+    "title": "Knees to Chest Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Lower Back, Glutes. Instructions: Lie on back, pull knees toward chest, hold with arms wrapped around legs."
+  },
+  {
+    "id": "doc_71",
+    "title": "Reverse Lunge",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Hamstrings. Instructions: Step one foot backward, lower hips, push through front heel to return upright."
+  },
+  {
+    "id": "doc_72",
+    "title": "Shoulder Taps",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Hold, Muscle Groups: Shoulders, Core, Triceps. Instructions: In plank position, tap opposite shoulder with hand while keeping hips steady."
+  },
+  {
+    "id": "doc_73",
+    "title": "Donkey Kicks",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hamstrings, Core. Instructions: On hands and knees, kick one leg upward keeping knee bent, then return."
+  },
+  {
+    "id": "doc_74",
+    "title": "Forearm Plank Rock",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Abs, Shoulders, Glutes. Instructions: In forearm plank, rock body forward and backward while maintaining straight line."
+  },
+  {
+    "id": "doc_75",
+    "title": "Front Squat",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Core. Instructions: Hold barbell at front of shoulders, squat down and rise while keeping chest up."
+  },
+  {
+    "id": "doc_76",
+    "title": "Chest Stretch on Wall",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Chest, Shoulders. Instructions: Place hand on wall, rotate torso away to stretch chest and front shoulder."
+  },
+  {
+    "id": "doc_77",
+    "title": "Band Squat to Row",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Full Body, Type: Pull, Muscle Groups: Glutes, Quads, Back, Biceps. Instructions: Anchor band, perform a squat then row handles toward chest."
+  },
+  {
+    "id": "doc_78",
+    "title": "Zercher Squat",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Core. Instructions: Hold bar in elbow crease, squat by bending knees and hips, return upright."
+  },
+  {
+    "id": "doc_79",
+    "title": "Reverse Crunch on Bench",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Push, Muscle Groups: Abs, Hip Flexors. Instructions: Lie on bench, curl hips toward chest, then lower slowly."
+  },
+  {
+    "id": "doc_80",
+    "title": "Dumbbell Pullover",
+    "text": "Activity: Strength, Equipment: Dumbbell, Body Part: Upper Body, Type: Pull, Muscle Groups: Chest, Lats, Triceps. Instructions: Lie on bench, hold dumbbell over chest, lower behind head, then raise."
+  },
+  {
+    "id": "doc_81",
+    "title": "Supine Twist",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Stretch, Muscle Groups: Spine, Obliques, Glutes. Instructions: Lie on back, rotate knees to one side while keeping shoulders flat on floor."
+  },
+  {
+    "id": "doc_82",
+    "title": "Wall Pike Press",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Upper Body, Type: Push, Muscle Groups: Shoulders, Triceps. Instructions: From a pike position with feet on wall, bend elbows to lower head, then press back up."
+  },
+  {
+    "id": "doc_83",
+    "title": "Knee Push-Up",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Triceps, Shoulders. Instructions: From knees and hands, lower chest toward floor, then press up."
+  },
+  {
+    "id": "doc_84",
+    "title": "Banded Glute Bridge",
+    "text": "Activity: Mobility, Equipment: Resistance Band, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hamstrings, Core. Instructions: Lie on back with band above knees, lift hips while pushing knees outward."
+  },
+  {
+    "id": "doc_85",
+    "title": "Wall Hamstring Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Hamstrings, Calves. Instructions: Lie on back, place leg up against wall, keep it straight to stretch."
+  },
+  {
+    "id": "doc_86",
+    "title": "Barbell Hip Thrust",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hamstrings, Core. Instructions: Rest back on bench, barbell on hips, thrust upward, then lower."
+  },
+  {
+    "id": "doc_87",
+    "title": "Side Plank with Reach Under",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Obliques, Shoulders, Glutes. Instructions: Hold side plank, reach top arm under torso, then return to start."
+  },
+  {
+    "id": "doc_88",
+    "title": "Cable Lat Pullover",
+    "text": "Activity: Strength, Equipment: Cable Machine, Body Part: Upper Body, Type: Pull, Muscle Groups: Lats, Triceps, Core. Instructions: Hold straight bar, pull it downward in arc while keeping arms straight."
+  },
+  {
+    "id": "doc_89",
+    "title": "Half-Kneeling Press",
+    "text": "Activity: Strength, Equipment: Dumbbell, Body Part: Upper Body, Type: Push, Muscle Groups: Shoulders, Triceps, Core. Instructions: In lunge position, press dumbbell overhead with one arm, lower back down."
+  },
+  {
+    "id": "doc_90",
+    "title": "Scapular Push-Up",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Push, Muscle Groups: Scapula, Shoulders, Core. Instructions: Keep arms straight, pinch and separate shoulder blades in plank position."
+  },
+  {
+    "id": "doc_91",
+    "title": "Isometric Lunge Hold",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Hold, Muscle Groups: Quads, Glutes, Hamstrings. Instructions: Lower into lunge and hold the position with knees at 90\u00b0 angles."
+  },
+  {
+    "id": "doc_92",
+    "title": "Standing Band Abduction",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hip Abductors. Instructions: Loop band above knees, lift one leg out to the side and slowly return."
+  },
+  {
+    "id": "doc_93",
+    "title": "Seated Cable Row",
+    "text": "Activity: Strength, Equipment: Cable Machine, Body Part: Upper Body, Type: Pull, Muscle Groups: Back, Biceps, Rear Delts. Instructions: Pull handles toward torso, squeeze shoulder blades, then return."
+  },
+  {
+    "id": "doc_94",
+    "title": "Power Skip",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Calves, Hip Flexors. Instructions: Skip forward powerfully, driving opposite knee and arm upward."
+  },
+  {
+    "id": "doc_95",
+    "title": "Quad Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Quadriceps, Hip Flexors. Instructions: Stand, pull one foot behind you to stretch front of thigh, hold and repeat."
+  },
+  {
+    "id": "doc_96",
+    "title": "Kettlebell Deadlift",
+    "text": "Activity: Strength, Equipment: Kettlebell, Body Part: Lower Body, Type: Pull, Muscle Groups: Glutes, Hamstrings, Core. Instructions: Stand with kettlebell between feet, hinge at hips, lift, then return slowly."
+  },
+  {
+    "id": "doc_97",
+    "title": "Side Lying Leg Lift",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hip Abductors. Instructions: Lie on your side, lift top leg up and down slowly, keeping it straight."
+  },
+  {
+    "id": "doc_98",
+    "title": "Face Pull",
+    "text": "Activity: Strength, Equipment: Cable Machine, Body Part: Upper Body, Type: Pull, Muscle Groups: Rear Delts, Traps, Upper Back. Instructions: Pull rope toward your face, elbows high and wide, then return."
+  },
+  {
+    "id": "doc_99",
+    "title": "Overhead Dumbbell Triceps Extension",
+    "text": "Activity: Strength, Equipment: Dumbbell, Body Part: Upper Body, Type: Push, Muscle Groups: Triceps, Shoulders. Instructions: Hold dumbbell overhead with both hands, bend elbows to lower behind head, extend to top."
+  },
+  {
+    "id": "doc_100",
+    "title": "Step-Through Lunge",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Hamstrings. Instructions: Step forward into lunge, then push back into reverse lunge with same leg."
+  },
+  {
+    "id": "doc_101",
+    "title": "Chin-Up",
+    "text": "Activity: Strength, Equipment: Bar, Body Part: Upper Body, Type: Pull, Muscle Groups: Lats, Biceps, Forearms. Instructions: Grip bar underhand, pull body up until chin clears bar, then lower slowly."
+  },
+  {
+    "id": "doc_102",
+    "title": "Cable Upright Row",
+    "text": "Activity: Strength, Equipment: Cable Machine, Body Part: Upper Body, Type: Pull, Muscle Groups: Shoulders, Traps, Biceps. Instructions: Pull cable up toward chest with elbows leading, then lower slowly."
+  },
+  {
+    "id": "doc_103",
+    "title": "Side Lunge with Reach",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Adductors, Glutes, Hamstrings. Instructions: Lunge sideways, reaching hand toward foot, then return upright."
+  },
+  {
+    "id": "doc_104",
+    "title": "Pelvic Tilt",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Abdominals, Lower Back. Instructions: Lie on back, tilt pelvis to flatten lower back against floor, hold, then release."
+  },
+  {
+    "id": "doc_105",
+    "title": "Kettlebell Goblet Squat",
+    "text": "Activity: Strength, Equipment: Kettlebell, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Core. Instructions: Hold kettlebell at chest, squat down with upright torso, return to standing."
+  },
+  {
+    "id": "doc_106",
+    "title": "Banded Lateral Walk",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hip Abductors. Instructions: Place band around thighs, step side to side while keeping tension on band."
+  },
+  {
+    "id": "doc_107",
+    "title": "Reverse Snow Angel",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Hold, Muscle Groups: Rear Delts, Traps, Upper Back. Instructions: Lie face down, arms at sides, sweep arms overhead like making snow angel."
+  },
+  {
+    "id": "doc_108",
+    "title": "Kneeling Lat Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Lats, Shoulders, Triceps. Instructions: Kneel with arms extended on surface, lower chest to stretch lats."
+  },
+  {
+    "id": "doc_109",
+    "title": "Barbell Front Raise",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Upper Body, Type: Push, Muscle Groups: Shoulders, Upper Chest. Instructions: Lift bar straight up to shoulder height, then lower under control."
+  },
+  {
+    "id": "doc_110",
+    "title": "Cable External Rotation",
+    "text": "Activity: Mobility, Equipment: Cable Machine, Body Part: Upper Body, Type: Pull, Muscle Groups: Rotator Cuff, Shoulders. Instructions: Hold cable at elbow height, rotate forearm outward, keep elbow tucked."
+  },
+  {
+    "id": "doc_111",
+    "title": "Hamstring Curl on Ball",
+    "text": "Activity: Strength, Equipment: Stability Ball, Body Part: Lower Body, Type: Pull, Muscle Groups: Hamstrings, Glutes, Core. Instructions: Lie on back, heels on ball, curl ball toward glutes, then extend."
+  },
+  {
+    "id": "doc_112",
+    "title": "Prone Y Raise",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Upper Body, Type: Push, Muscle Groups: Shoulders, Upper Back. Instructions: Lie face down, arms in Y shape, lift them off the floor and hold."
+  },
+  {
+    "id": "doc_113",
+    "title": "Hip Airplane",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Hold, Muscle Groups: Glutes, Core, Hip Stabilizers. Instructions: Balance on one leg, hinge forward, open hips to side, then return."
+  },
+  {
+    "id": "doc_114",
+    "title": "Crab Walk",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Push, Muscle Groups: Triceps, Glutes, Shoulders. Instructions: Sit, lift hips, walk backward/forward on hands and feet keeping hips off floor."
+  },
+  {
+    "id": "doc_115",
+    "title": "Kettlebell Suitcase Carry",
+    "text": "Activity: Strength, Equipment: Kettlebell, Body Part: Core, Type: Hold, Muscle Groups: Obliques, Forearms, Traps. Instructions: Hold kettlebell at side, walk slowly maintaining upright posture."
+  },
+  {
+    "id": "doc_116",
+    "title": "Crossover Toe Touch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Stretch, Muscle Groups: Hamstrings, Obliques. Instructions: Stand tall, reach opposite hand to opposite foot, alternate sides rhythmically."
+  },
+  {
+    "id": "doc_117",
+    "title": "Barbell Overhead Press",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Upper Body, Type: Push, Muscle Groups: Shoulders, Triceps, Upper Chest. Instructions: Press bar overhead from shoulder height, then lower under control."
+  },
+  {
+    "id": "doc_118",
+    "title": "Scissor Kicks",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Push, Muscle Groups: Lower Abs, Hip Flexors. Instructions: Lie back, alternate legs up/down in scissor motion while keeping core engaged."
+  },
+  {
+    "id": "doc_119",
+    "title": "Standing Calf Raise",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Calves. Instructions: Stand tall, raise heels off floor, pause, lower slowly."
+  },
+  {
+    "id": "doc_120",
+    "title": "Plank Walkout",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Full Body, Type: Push, Muscle Groups: Core, Shoulders, Hamstrings. Instructions: Bend at hips, walk hands forward to plank, then return."
+  },
+  {
+    "id": "doc_121",
+    "title": "Landmine Squat Press",
+    "text": "Activity: Strength, Equipment: Barbell (Landmine), Body Part: Full Body, Type: Push, Muscle Groups: Quads, Glutes, Shoulders. Instructions: Hold landmine bar at chest, squat then press overhead as you rise."
+  },
+  {
+    "id": "doc_122",
+    "title": "Figure Four Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Glutes, Piriformis, Hips. Instructions: Lie on back, cross ankle over opposite thigh, pull legs toward chest."
+  },
+  {
+    "id": "doc_123",
+    "title": "Overhead Reach Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Lats, Shoulders. Instructions: Stand tall, reach one arm overhead and gently lean to opposite side."
+  },
+  {
+    "id": "doc_124",
+    "title": "Kettlebell Clean",
+    "text": "Activity: Strength, Equipment: Kettlebell, Body Part: Full Body, Type: Pull, Muscle Groups: Glutes, Hamstrings, Biceps. Instructions: Swing kettlebell, rotate it to rack position at shoulder, then lower."
+  },
+  {
+    "id": "doc_125",
+    "title": "Jump Squat",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Calves. Instructions: Perform squat, then jump explosively upward, land soft into next squat."
+  },
+  {
+    "id": "doc_126",
+    "title": "Dumbbell Row",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Pull, Muscle Groups: Lats, Rhomboids, Biceps. Instructions: Hinge forward, pull dumbbells to ribs, then lower slowly."
+  },
+  {
+    "id": "doc_127",
+    "title": "Reverse Warrior Pose",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Full Body, Type: Stretch, Muscle Groups: Obliques, Quads, Shoulders. Instructions: In lunge position, lean torso backward while reaching arm overhead."
+  },
+  {
+    "id": "doc_128",
+    "title": "Frog Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Inner Thighs, Hips, Groin. Instructions: Kneel with knees wide, lower hips back gently to stretch inner thighs."
+  },
+  {
+    "id": "doc_129",
+    "title": "Climber Tap",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Core, Type: Push, Muscle Groups: Abs, Shoulders, Hip Flexors. Instructions: In plank, drive one knee in and tap opposite foot, alternate rapidly."
+  },
+  {
+    "id": "doc_130",
+    "title": "Cable Lateral Raise",
+    "text": "Activity: Strength, Equipment: Cable Machine, Body Part: Upper Body, Type: Push, Muscle Groups: Deltoids, Traps. Instructions: Raise arm laterally with cable tension to shoulder height, lower slowly."
+  },
+  {
+    "id": "doc_131",
+    "title": "Kneeling Push-Up",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Triceps. Instructions: From knees, lower chest to floor, press up while keeping core tight."
+  },
+  {
+    "id": "doc_132",
+    "title": "Side Lying Thoracic Twist",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Thoracic Spine, Shoulders. Instructions: Lie on side, twist top arm across body to floor, hold stretch."
+  },
+  {
+    "id": "doc_133",
+    "title": "Fire Hydrant",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hips, Core. Instructions: On hands and knees, lift leg to side at 90\u00b0, return slowly and repeat."
+  },
+  {
+    "id": "doc_134",
+    "title": "Standing Hip Circles",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Mobility, Muscle Groups: Hip Flexors, Glutes. Instructions: Stand tall, lift knee and rotate hip in circular motion both directions."
+  },
+  {
+    "id": "doc_135",
+    "title": "Side-Lying T-Spine Opener",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Thoracic Spine, Shoulders. Instructions: Lie on side, twist open top arm and rotate torso for gentle stretch."
+  },
+  {
+    "id": "doc_136",
+    "title": "Seated Band Row",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Back, Biceps. Instructions: Sit with legs extended, pull band toward torso while squeezing shoulder blades."
+  },
+  {
+    "id": "doc_137",
+    "title": "Overhead Barbell Carry",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Full Body, Type: Hold, Muscle Groups: Shoulders, Core, Grip. Instructions: Hold barbell locked out overhead, walk while keeping tight and stable posture."
+  },
+  {
+    "id": "doc_138",
+    "title": "Dead Hang",
+    "text": "Activity: Mobility, Equipment: Bar, Body Part: Upper Body, Type: Hold, Muscle Groups: Forearms, Shoulders, Core. Instructions: Grab pull-up bar and hang with arms extended, keep body still and core tight."
+  },
+  {
+    "id": "doc_139",
+    "title": "Skater Hops",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Calves. Instructions: Jump side to side landing on one leg, keep low and control each landing."
+  },
+  {
+    "id": "doc_140",
+    "title": "Glute March on Stability Ball",
+    "text": "Activity: Strength, Equipment: Stability Ball, Body Part: Lower Body, Type: Hold, Muscle Groups: Glutes, Core, Hamstrings. Instructions: Bridge hips on ball, alternate lifting feet while hips remain stable."
+  },
+  {
+    "id": "doc_141",
+    "title": "Kettlebell Snatch",
+    "text": "Activity: Strength, Equipment: Kettlebell, Body Part: Full Body, Type: Pull, Muscle Groups: Hamstrings, Glutes, Shoulders. Instructions: Swing kettlebell overhead in one fluid motion, stabilize at the top."
+  },
+  {
+    "id": "doc_142",
+    "title": "World\u2019s Greatest Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Full Body, Type: Stretch, Muscle Groups: Hip Flexors, Hamstrings, Spine. Instructions: Lunge forward, place hands down, rotate torso and reach upward."
+  },
+  {
+    "id": "doc_143",
+    "title": "Renegade Row",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Pull, Muscle Groups: Back, Core, Biceps. Instructions: In plank holding dumbbells, row one arm at a time keeping body stable."
+  },
+  {
+    "id": "doc_144",
+    "title": "Wall Calf Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Calves, Achilles Tendon. Instructions: Place foot against wall, lean forward to stretch the calf."
+  },
+  {
+    "id": "doc_145",
+    "title": "Barbell Glute Bridge",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hamstrings, Core. Instructions: Lie on back with bar on hips, drive hips up until fully extended, lower slowly."
+  },
+  {
+    "id": "doc_146",
+    "title": "Windshield Wipers",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Obliques, Abs. Instructions: Lie back, lift legs, rotate them side to side while maintaining core tension."
+  },
+  {
+    "id": "doc_147",
+    "title": "Overhead Squat",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Full Body, Type: Push, Muscle Groups: Shoulders, Quads, Core. Instructions: Hold bar overhead, squat deeply while keeping arms locked and torso upright."
+  },
+  {
+    "id": "doc_148",
+    "title": "Banded Pull-Apart",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Rear Delts, Rhomboids, Traps. Instructions: Hold band at chest, pull ends apart by squeezing shoulder blades together."
+  },
+  {
+    "id": "doc_149",
+    "title": "Mountain Climber Twist",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Core, Type: Push, Muscle Groups: Abs, Shoulders, Obliques. Instructions: Drive knees toward opposite elbows quickly from plank position."
+  },
+  {
+    "id": "doc_150",
+    "title": "Sliding Hamstring Curl",
+    "text": "Activity: Strength, Equipment: Sliders, Body Part: Lower Body, Type: Pull, Muscle Groups: Hamstrings, Glutes. Instructions: Lie back, feet on sliders, slide heels in and out while keeping hips lifted."
+  },
+  {
+    "id": "doc_151",
+    "title": "Spiderman Crawl",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Full Body, Type: Push, Muscle Groups: Core, Shoulders, Hips. Instructions: Crawl forward on hands and feet, keeping body low and hips mobile."
+  },
+  {
+    "id": "doc_152",
+    "title": "Landmine Rotation",
+    "text": "Activity: Strength, Equipment: Barbell (Landmine), Body Part: Core, Type: Pull, Muscle Groups: Obliques, Shoulders, Abs. Instructions: Grip end of barbell, rotate side to side while maintaining hip stability."
+  },
+  {
+    "id": "doc_153",
+    "title": "Bodyweight Good Morning",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Hamstrings, Glutes, Spinal Erectors. Instructions: Stand tall, hinge at hips with hands behind head, then return upright."
+  },
+  {
+    "id": "doc_154",
+    "title": "Kettlebell High Pull",
+    "text": "Activity: Strength, Equipment: Kettlebell, Body Part: Upper Body, Type: Pull, Muscle Groups: Traps, Delts, Biceps. Instructions: Pull kettlebell up toward chin, elbows higher than wrists, then lower."
+  },
+  {
+    "id": "doc_155",
+    "title": "Band-Assisted Pull-Up",
+    "text": "Activity: Strength, Equipment: Bar, Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Lats, Biceps, Back. Instructions: Loop band on bar and foot, pull yourself up until chin clears bar."
+  },
+  {
+    "id": "doc_156",
+    "title": "Wall Angels on Foam Roller",
+    "text": "Activity: Mobility, Equipment: Foam Roller, Body Part: Upper Body, Type: Hold, Muscle Groups: Shoulders, Upper Back, Thoracic Spine. Instructions: Lie on roller, move arms in angel motion keeping contact with wall."
+  },
+  {
+    "id": "doc_157",
+    "title": "Bird Dog Row",
+    "text": "Activity: Strength, Equipment: Dumbbell, Body Part: Core, Type: Hold, Muscle Groups: Back, Glutes, Core. Instructions: In bird dog position, row dumbbell with one arm while maintaining balance."
+  },
+  {
+    "id": "doc_158",
+    "title": "Hip Bridge March",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Core, Hamstrings. Instructions: Lift hips into bridge, alternate lifting knees one at a time."
+  },
+  {
+    "id": "doc_159",
+    "title": "90/90 Hip Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Hip Rotators, Glutes. Instructions: Sit with one leg bent in front, one behind, lean into front leg for stretch."
+  },
+  {
+    "id": "doc_160",
+    "title": "Stability Ball Stir the Pot",
+    "text": "Activity: Strength, Equipment: Stability Ball, Body Part: Core, Type: Hold, Muscle Groups: Abs, Shoulders, Obliques. Instructions: Forearms on ball in plank, make slow circles with arms while keeping core tight."
+  },
+  {
+    "id": "doc_161",
+    "title": "Reverse Fly with Band",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Rear Delts, Traps. Instructions: Pull band apart with arms extended in front, keeping arms straight."
+  },
+  {
+    "id": "doc_162",
+    "title": "Jumping Lunge",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Calves. Instructions: Lunge and jump to switch legs mid-air, landing into next lunge."
+  },
+  {
+    "id": "doc_163",
+    "title": "Kettlebell Rack Carry",
+    "text": "Activity: Strength, Equipment: Kettlebell, Body Part: Core, Type: Hold, Muscle Groups: Core, Shoulders, Traps. Instructions: Hold kettlebell at shoulder in rack position, walk maintaining posture."
+  },
+  {
+    "id": "doc_164",
+    "title": "Foam Rolling Quads",
+    "text": "Activity: Mobility, Equipment: Foam Roller, Body Part: Lower Body, Type: Stretch, Muscle Groups: Quadriceps. Instructions: Lie face down with roller under thighs, roll slowly to massage quads."
+  },
+  {
+    "id": "doc_165",
+    "title": "Dumbbell Lateral Lunge",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Adductors, Quads. Instructions: Step to side with dumbbells, lower into lunge, push back to center."
+  },
+  {
+    "id": "doc_166",
+    "title": "Side Plank Reach Through",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Obliques, Shoulders. Instructions: From side plank, reach top arm under torso, rotate back to start."
+  },
+  {
+    "id": "doc_167",
+    "title": "Thread the Needle Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Shoulders, Upper Back. Instructions: On hands and knees, slide one arm under the other, rest shoulder to floor."
+  },
+  {
+    "id": "doc_168",
+    "title": "Front Rack Step-Up",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Core. Instructions: Barbell in front rack, step onto platform, drive through heel to stand tall."
+  },
+  {
+    "id": "doc_169",
+    "title": "Standing Shoulder Mobility Flow",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Delts, Chest, Lats. Instructions: Flow arms overhead, behind back, and across chest to loosen shoulders."
+  },
+  {
+    "id": "doc_170",
+    "title": "Chest Opener on Wall",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Pecs, Biceps, Shoulders. Instructions: Place palm on wall, rotate body away to stretch chest."
+  },
+  {
+    "id": "doc_171",
+    "title": "Deadbug",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Abs, Hip Flexors, Shoulders. Instructions: Lie back, arms and legs in air, extend opposite limbs while keeping core tight."
+  },
+  {
+    "id": "doc_172",
+    "title": "Banded Hip Abduction",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hip Abductors. Instructions: Band around legs, lift leg to side while keeping hips level."
+  },
+  {
+    "id": "doc_173",
+    "title": "Reverse Plank",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Shoulders, Glutes, Hamstrings. Instructions: Sit with legs extended, lift hips up and hold with arms supporting behind."
+  },
+  {
+    "id": "doc_174",
+    "title": "Wall-Assisted Handstand",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Upper Body, Type: Hold, Muscle Groups: Shoulders, Core, Wrists. Instructions: Kick up into handstand against wall, maintain balance and tight core."
+  },
+  {
+    "id": "doc_175",
+    "title": "Bent Arm Wall Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Pecs, Shoulders, Biceps. Instructions: Place bent arm on wall, rotate body away to stretch chest and shoulder."
+  },
+  {
+    "id": "doc_176",
+    "title": "Speed Skaters",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Hamstrings. Instructions: Leap side to side landing on one leg, swing arms for momentum."
+  },
+  {
+    "id": "doc_177",
+    "title": "Kettlebell Windmill",
+    "text": "Activity: Strength, Equipment: Kettlebell, Body Part: Full Body, Type: Hold, Muscle Groups: Obliques, Shoulders, Hips. Instructions: Hold kettlebell overhead, bend to side and touch opposite foot."
+  },
+  {
+    "id": "doc_178",
+    "title": "Wall Slides",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Hold, Muscle Groups: Shoulders, Upper Back. Instructions: Slide arms up and down against wall maintaining contact, focus on posture."
+  },
+  {
+    "id": "doc_179",
+    "title": "Barbell Lunge",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Hamstrings. Instructions: Bar on back, step forward into lunge, push back to standing."
+  },
+  {
+    "id": "doc_180",
+    "title": "Overhead Band Pull Apart",
+    "text": "Activity: Mobility, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Lats, Rear Delts, Traps. Instructions: Hold band overhead, pull apart and return slowly under control."
+  },
+  {
+    "id": "doc_181",
+    "title": "Band-Assisted Dips",
+    "text": "Activity: Strength, Equipment: Resistance Band, Parallel Bars, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Triceps, Shoulders. Instructions: Wrap band on dip bars, lower into dip and press back up using assistance."
+  },
+  {
+    "id": "doc_182",
+    "title": "Superman Hold",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Lower Back, Glutes, Shoulders. Instructions: Lie on stomach, lift arms and legs off floor, hold position while squeezing glutes."
+  },
+  {
+    "id": "doc_183",
+    "title": "Front Lever Hold",
+    "text": "Activity: Strength, Equipment: Bar, Body Part: Core, Type: Hold, Muscle Groups: Lats, Abs, Biceps. Instructions: Hang from bar, lift legs and body horizontally while keeping body straight."
+  },
+  {
+    "id": "doc_184",
+    "title": "Overhead Band Squat",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Full Body, Type: Push, Muscle Groups: Quads, Shoulders, Core. Instructions: Hold band overhead, perform deep squat while maintaining posture."
+  },
+  {
+    "id": "doc_185",
+    "title": "Wall Climb",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Full Body, Type: Push, Muscle Groups: Shoulders, Core, Quads. Instructions: Start prone near wall, walk feet up wall and hands closer to wall into inverted position."
+  },
+  {
+    "id": "doc_186",
+    "title": "Band External Rotation",
+    "text": "Activity: Mobility, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Rotator Cuff, Delts. Instructions: Anchor band at side, rotate arm outward keeping elbow fixed at 90\u00b0."
+  },
+  {
+    "id": "doc_187",
+    "title": "Wall Pec Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Chest, Biceps. Instructions: Stand sideways to wall, place arm behind and rotate away to stretch pec."
+  },
+  {
+    "id": "doc_188",
+    "title": "Seated Row (Band)",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Back, Biceps, Lats. Instructions: Sit with legs extended, pull band handles toward body, squeeze shoulder blades."
+  },
+  {
+    "id": "doc_189",
+    "title": "Banded Terminal Knee Extension",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Hamstrings. Instructions: Loop band behind knee, extend leg to full lockout, return slowly."
+  },
+  {
+    "id": "doc_190",
+    "title": "L-Sit Hold",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Abs, Hip Flexors, Triceps. Instructions: Support body on parallel bars with legs extended straight out in front."
+  },
+  {
+    "id": "doc_191",
+    "title": "Clamshell",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Push, Muscle Groups: Glute Medius, Hip Abductors. Instructions: Lie on side, knees bent, open and close top knee while feet stay together."
+  },
+  {
+    "id": "doc_192",
+    "title": "Dead Bug with Band",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Core, Type: Hold, Muscle Groups: Abs, Hip Flexors, Shoulders. Instructions: Anchor band above, extend opposite limbs while keeping tension on band."
+  },
+  {
+    "id": "doc_193",
+    "title": "Side-Lying Thoracic Rotation",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Spine, Shoulders, Obliques. Instructions: Lie on side, rotate upper body back while keeping knees together."
+  },
+  {
+    "id": "doc_194",
+    "title": "Box Step-Down",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Hamstrings. Instructions: Stand on box, slowly lower one leg down and control descent."
+  },
+  {
+    "id": "doc_195",
+    "title": "World\u2019s Greatest Hip Opener",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Hip Flexors, Hamstrings. Instructions: Step into deep lunge, rotate torso upward, hold and switch sides."
+  },
+  {
+    "id": "doc_196",
+    "title": "Scapular Push-Ups",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Upper Body, Type: Push, Muscle Groups: Serratus Anterior, Traps. Instructions: From plank, squeeze shoulder blades together, then push them apart."
+  },
+  {
+    "id": "doc_197",
+    "title": "Fire Hydrants",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hips, Core. Instructions: On all fours, lift leg laterally, pause at top, return to floor."
+  },
+  {
+    "id": "doc_198",
+    "title": "Scorpion Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Full Body, Type: Stretch, Muscle Groups: Lower Back, Hips, Shoulders. Instructions: Lie prone, rotate one leg across body to opposite side."
+  },
+  {
+    "id": "doc_199",
+    "title": "Split Stance Dumbbell Curl",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Pull, Muscle Groups: Biceps, Forearms. Instructions: Stagger stance, curl dumbbells to shoulders, control on descent."
+  },
+  {
+    "id": "doc_200",
+    "title": "Band Pull-Apart Diagonal",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Shoulders, Rhomboids. Instructions: Hold band diagonally, pull apart from hip to overhead."
+  },
+  {
+    "id": "doc_201",
+    "title": "Wall Facing Squat",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Ankles, Hips, Spine. Instructions: Face wall closely, squat deeply while keeping arms up and chest tall."
+  },
+  {
+    "id": "doc_202",
+    "title": "Tripod Headstand Hold",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Shoulders, Neck, Core. Instructions: Support body on head and hands in tripod, engage core to hold balance."
+  },
+  {
+    "id": "doc_203",
+    "title": "Crossover Lateral Lunge",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Adductors, Quads, Glutes. Instructions: Step leg behind and across into side lunge, return to start."
+  },
+  {
+    "id": "doc_204",
+    "title": "Band Face Pull",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Rear Delts, Traps, Rhomboids. Instructions: Anchor band, pull toward face with elbows high and wide."
+  },
+  {
+    "id": "doc_205",
+    "title": "Butterfly Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Adductors, Groin. Instructions: Sit, bring soles of feet together, push knees toward ground gently."
+  },
+  {
+    "id": "doc_206",
+    "title": "Side Shuffle",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Calves. Instructions: Shuffle laterally in athletic stance, stay low and fast."
+  },
+  {
+    "id": "doc_207",
+    "title": "Wall Walk",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Full Body, Type: Push, Muscle Groups: Shoulders, Core, Triceps. Instructions: From prone, walk feet up wall and hands toward wall into vertical position."
+  },
+  {
+    "id": "doc_208",
+    "title": "Band Lateral Walk",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hips. Instructions: Place band around legs, step sideways keeping tension throughout."
+  },
+  {
+    "id": "doc_209",
+    "title": "Straight Arm Lat Pulldown (Band)",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Lats, Shoulders, Triceps. Instructions: Pull band down with straight arms, squeeze lats at bottom."
+  },
+  {
+    "id": "doc_210",
+    "title": "Isometric Quad Hold",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Hold, Muscle Groups: Quads, Core. Instructions: Sit in a low squat or lunge, hold position to activate quad."
+  },
+  {
+    "id": "doc_211",
+    "title": "Dynamic Hamstring Kick",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Hamstrings, Glutes. Instructions: Kick leg forward while walking to stretch hamstring dynamically."
+  },
+  {
+    "id": "doc_212",
+    "title": "Thread the Needle (Band)",
+    "text": "Activity: Mobility, Equipment: Resistance Band, Body Part: Upper Body, Type: Stretch, Muscle Groups: Shoulders, Traps. Instructions: Anchor band low, reach arm through and twist torso for stretch."
+  },
+  {
+    "id": "doc_213",
+    "title": "Band Hip Flexor Stretch",
+    "text": "Activity: Mobility, Equipment: Resistance Band, Body Part: Lower Body, Type: Stretch, Muscle Groups: Hip Flexors, Quads. Instructions: Anchor band behind hip, lunge forward to stretch front hip."
+  },
+  {
+    "id": "doc_214",
+    "title": "Seated Dumbbell Press",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Push, Muscle Groups: Shoulders, Triceps. Instructions: Sit on bench, press dumbbells overhead, return with control."
+  },
+  {
+    "id": "doc_215",
+    "title": "Reverse Sled Drag",
+    "text": "Activity: Strength, Equipment: Sled, Body Part: Lower Body, Type: Pull, Muscle Groups: Quads, Glutes, Hamstrings. Instructions: Walk backward while pulling sled, stay low and drive with legs."
+  },
+  {
+    "id": "doc_216",
+    "title": "Side Plank with Leg Raise",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Obliques, Glutes, Adductors. Instructions: Hold side plank, lift top leg upward and hold."
+  },
+  {
+    "id": "doc_217",
+    "title": "Wall Hip Opener",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Hips, Groin, Glutes. Instructions: Lie on back with legs up against wall, let knees drop outward."
+  },
+  {
+    "id": "doc_218",
+    "title": "Split Squat Hold",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Hold, Muscle Groups: Glutes, Quads, Core. Instructions: Hold bottom of split squat position, keep torso upright and core engaged."
+  },
+  {
+    "id": "doc_219",
+    "title": "Isometric Wall Push",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Shoulders, Triceps. Instructions: Stand facing wall, push against it as hard as possible without movement."
+  },
+  {
+    "id": "doc_220",
+    "title": "Copenhagen Plank",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Adductors, Obliques. Instructions: Place top leg on elevated surface, hold side plank position with core tight."
+  },
+  {
+    "id": "doc_221",
+    "title": "Standing Band Chest Press",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Triceps, Shoulders. Instructions: Anchor band behind, press handles forward like bench press."
+  },
+  {
+    "id": "doc_222",
+    "title": "Deadlift (Kettlebell)",
+    "text": "Activity: Strength, Equipment: Kettlebells, Body Part: Lower Body, Type: Pull, Muscle Groups: Glutes, Hamstrings, Back. Instructions: Stand over kettlebell, hinge at hips, lift with flat back and stand tall."
+  },
+  {
+    "id": "doc_223",
+    "title": "Shoulder Wall Slides",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Shoulders, Traps. Instructions: Stand with back to wall, slide arms upward maintaining contact with wall."
+  },
+  {
+    "id": "doc_224",
+    "title": "Standing Knee Drive",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Hip Flexors, Core, Quads. Instructions: Stand tall, drive knee up quickly as if running in place."
+  },
+  {
+    "id": "doc_225",
+    "title": "Band Hamstring Curl",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Pull, Muscle Groups: Hamstrings, Glutes. Instructions: Anchor band behind, curl heel toward glutes while keeping hips stable."
+  },
+  {
+    "id": "doc_226",
+    "title": "Supine Twist Stretch",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Core, Type: Stretch, Muscle Groups: Spine, Obliques, Glutes. Instructions: Lie on back, rotate one leg across body while keeping shoulders down."
+  },
+  {
+    "id": "doc_227",
+    "title": "Front Rack Barbell Lunge",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Core. Instructions: Hold bar in front rack, step into lunge and return with control."
+  },
+  {
+    "id": "doc_228",
+    "title": "Standing Scapular Retraction",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Rhomboids, Traps. Instructions: Stand tall, pinch shoulder blades together and hold briefly."
+  },
+  {
+    "id": "doc_229",
+    "title": "Star Plank",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Core, Type: Hold, Muscle Groups: Obliques, Glutes, Shoulders. Instructions: Hold side plank with top arm and leg lifted, keep body aligned."
+  },
+  {
+    "id": "doc_230",
+    "title": "Band Upright Row",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Traps, Delts, Biceps. Instructions: Step on band, pull handles upward to chin with elbows leading."
+  },
+  {
+    "id": "doc_231",
+    "title": "Banded Hip Hinge",
+    "text": "Activity: Mobility, Equipment: Resistance Band, Body Part: Lower Body, Type: Stretch, Muscle Groups: Hamstrings, Glutes. Instructions: Loop band at hips, hinge forward with neutral spine, return to stand."
+  },
+  {
+    "id": "doc_232",
+    "title": "Skater Lunge",
+    "text": "Activity: Cardio, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Quads, Calves. Instructions: Hop laterally and land into lunge, repeat side to side."
+  },
+  {
+    "id": "doc_233",
+    "title": "Wall Angel",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Shoulders, Upper Back. Instructions: Press arms against wall in goalpost shape, move hands up and down slowly."
+  },
+  {
+    "id": "doc_234",
+    "title": "Banded Lat Pullover",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Lats, Triceps, Core. Instructions: Anchor band, pull overhead to thighs keeping arms straight."
+  },
+  {
+    "id": "doc_235",
+    "title": "Glute Bridge March",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Hold, Muscle Groups: Glutes, Hamstrings, Core. Instructions: Hold glute bridge, lift one knee at a time without dropping hips."
+  },
+  {
+    "id": "doc_236",
+    "title": "Isometric Bicep Curl (Band)",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Hold, Muscle Groups: Biceps, Forearms. Instructions: Hold curl at 90\u00b0 angle, maintain tension on band."
+  },
+  {
+    "id": "doc_237",
+    "title": "Kneeling Overhead Band Reach",
+    "text": "Activity: Mobility, Equipment: Resistance Band, Body Part: Upper Body, Type: Stretch, Muscle Groups: Lats, Shoulders, Spine. Instructions: Anchor band above, kneel and reach forward to stretch."
+  },
+  {
+    "id": "doc_238",
+    "title": "Push Press (Barbell)",
+    "text": "Activity: Strength, Equipment: Barbell, Body Part: Upper Body, Type: Push, Muscle Groups: Shoulders, Triceps, Legs. Instructions: Dip knees, press bar overhead using leg drive, lockout arms."
+  },
+  {
+    "id": "doc_239",
+    "title": "Side-Lying Leg Circles",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Lower Body, Type: Stretch, Muscle Groups: Glutes, Hip Rotators. Instructions: Lie on side, lift top leg and perform slow controlled circles."
+  },
+  {
+    "id": "doc_240",
+    "title": "Band Good Morning",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Pull, Muscle Groups: Hamstrings, Glutes, Lower Back. Instructions: Step on band, loop over shoulders, hinge at hips then return."
+  },
+  {
+    "id": "doc_241",
+    "title": "Staggered Push-Up",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Triceps, Core. Instructions: Perform push-up with one hand higher, alternate sides each rep."
+  },
+  {
+    "id": "doc_242",
+    "title": "World\u2019s Greatest Stretch with Rotation",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Full Body, Type: Stretch, Muscle Groups: Hips, Spine, Shoulders. Instructions: Lunge, place hand on ground, rotate opposite arm upward."
+  },
+  {
+    "id": "doc_243",
+    "title": "Banded Clamshell with Hold",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Hold, Muscle Groups: Glutes, Hips. Instructions: Perform clamshell movement and hold at top of each rep."
+  },
+  {
+    "id": "doc_244",
+    "title": "Banded Chest Fly",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Push, Muscle Groups: Chest, Shoulders, Biceps. Instructions: Anchor band behind, open arms wide and bring them together in front."
+  },
+  {
+    "id": "doc_245",
+    "title": "Dead Bug with Overhead Band Tension",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Core, Type: Hold, Muscle Groups: Abs, Lats. Instructions: Hold band overhead, extend limbs alternately while keeping tension."
+  },
+  {
+    "id": "doc_246",
+    "title": "Kettlebell Suitcase Deadlift",
+    "text": "Activity: Strength, Equipment: Kettlebells, Body Part: Lower Body, Type: Pull, Muscle Groups: Glutes, Hamstrings, Obliques. Instructions: Lift kettlebell with one hand from side while keeping back flat."
+  },
+  {
+    "id": "doc_247",
+    "title": "Wall Slide with Lift Off",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Shoulders, Traps. Instructions: Slide arms up wall, then lift slightly away from wall, hold and return."
+  },
+  {
+    "id": "doc_248",
+    "title": "Single-Leg Glute Bridge",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hamstrings. Instructions: Lift one leg, press hips up with opposite glute, control down."
+  },
+  {
+    "id": "doc_249",
+    "title": "Banded Wrist Curl",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Forearms, Biceps. Instructions: Anchor band, curl wrist upward against resistance, return slowly."
+  },
+  {
+    "id": "doc_250",
+    "title": "Front Rack Dumbbell Step-Up",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Core. Instructions: Hold dumbbells at shoulders, step onto box and drive through heel."
+  },
+  {
+    "id": "doc_251",
+    "title": "Straight-Arm Band Pulldown",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Upper Body, Type: Pull, Muscle Groups: Lats, Shoulders, Core. Instructions: Anchor band above, pull handles to thighs with arms straight."
+  },
+  {
+    "id": "doc_252",
+    "title": "Overhead Shoulder CARs",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Shoulders, Rotator Cuff. Instructions: Raise one arm overhead and rotate fully through range of motion."
+  },
+  {
+    "id": "doc_253",
+    "title": "Bodyweight Lateral Step-Down",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Push, Muscle Groups: Quads, Glutes, Calves. Instructions: Stand on elevated surface, lower one leg down to floor slowly."
+  },
+  {
+    "id": "doc_254",
+    "title": "Band-Resisted Monster Walks",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Push, Muscle Groups: Glutes, Hips, Quads. Instructions: Place band around legs, step diagonally forward in low squat."
+  },
+  {
+    "id": "doc_255",
+    "title": "Chest-Supported Dumbbell Row",
+    "text": "Activity: Strength, Equipment: Dumbbells, Body Part: Upper Body, Type: Pull, Muscle Groups: Lats, Rhomboids, Biceps. Instructions: Lie chest down on incline bench, pull dumbbells to ribs."
+  },
+  {
+    "id": "doc_256",
+    "title": "Overhead Plate Hold",
+    "text": "Activity: Strength, Equipment: Weight Plate, Body Part: Upper Body, Type: Hold, Muscle Groups: Shoulders, Traps, Core. Instructions: Hold plate overhead with arms locked, maintain upright posture."
+  },
+  {
+    "id": "doc_257",
+    "title": "Shoulder CARs (Controlled Articular Rotations)",
+    "text": "Activity: Mobility, Equipment: Bodyweight, Body Part: Upper Body, Type: Stretch, Muscle Groups: Shoulders, Traps. Instructions: Move arm through full controlled range while keeping torso stable."
+  },
+  {
+    "id": "doc_258",
+    "title": "Isometric Split Squat Hold",
+    "text": "Activity: Strength, Equipment: Bodyweight, Body Part: Lower Body, Type: Hold, Muscle Groups: Glutes, Quads, Hamstrings. Instructions: Lower into split squat and hold at bottom with core tight."
+  },
+  {
+    "id": "doc_259",
+    "title": "Band Pull-Through",
+    "text": "Activity: Strength, Equipment: Resistance Band, Body Part: Lower Body, Type: Pull, Muscle Groups: Hamstrings, Glutes, Back. Instructions: Anchor band low, pull through legs to stand tall while squeezing glutes."
+  },
+  {
+    "id": "doc_260",
+    "title": "Supine Hamstring Stretch (Band)",
+    "text": "Activity: Mobility, Equipment: Resistance Band, Body Part: Lower Body, Type: Stretch, Muscle Groups: Hamstrings, Calves. Instructions: Lie on back, loop band over foot, pull leg toward chest."
+  }
+]
